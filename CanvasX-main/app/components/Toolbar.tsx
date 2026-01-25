@@ -97,7 +97,7 @@ const ToolButton: React.FC<ToolButtonProps> = ({
             transition-colors duration-150 ease-in-out
             ${
               isActive
-                ? "bg-[#FFA500] text-white"
+                ? "bg-zinc-800 text-white"
                 : "text-gray-400 hover:text-white hover:bg-zinc-800"
             }
           `}

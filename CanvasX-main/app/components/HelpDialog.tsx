@@ -29,7 +29,7 @@ function HelpDialog() {
         }}
       >
         <DialogHeader>
-          <DialogTitle className="text-[#FFA500] text-xl">
+          <DialogTitle className="text-white text-xl">
             How to Use CanvasX
           </DialogTitle>
           <DialogDescription className="text-neutral-400">
@@ -40,7 +40,7 @@ function HelpDialog() {
         <div className="space-y-6 text-sm">
           {/* Overview */}
           <section>
-            <h3 className="text-[#FFA500] font-semibold mb-2">About CanvasX</h3>
+            <h3 className="text-white font-semibold mb-2">About CanvasX</h3>
             <p className="text-neutral-300">
               CanvasX is a collaborative drawing and sketching tool. Create and
               edit beautiful drawings, shapes, and diagrams. Share your canvas

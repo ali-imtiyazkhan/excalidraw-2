@@ -30,15 +30,15 @@ function Navbar() {
       <div className="flex items-center justify-between mx-10">
         {/* Logo */}
         <div className="flex items-center h-12 space-x-2">
-          <Paintbrush className="h-6 w-6 text-[#FFA500]" aria-hidden="true" />
-          <span className="text-[#FFA500] text-xl font-semibold">CanvasX</span>
+          <Paintbrush className="h-6 w-6 text-white" aria-hidden="true" />
+          <span className="text-white text-xl font-semibold">CanvasX</span>
         </div>
 
         {/* Share button + modal */}
         <div className="flex items-center gap-3">
           <Dialog>
             <DialogTrigger asChild>
-              <Button className="bg-[#FFA500] hover:bg-[#ffb733] text-white font-semibold px-4 py-1.5 rounded-lg transition-all">
+              <Button className="bg-white hover:bg-zinc-200 text-black font-semibold px-4 py-1.5 rounded-lg transition-all">
                 Share
               </Button>
             </DialogTrigger>
@@ -53,7 +53,7 @@ function Navbar() {
               onOpenAutoFocus={(e) => e.preventDefault()}
             >
               <DialogHeader>
-                <DialogTitle className="text-[#FFA500] text-lg">
+                <DialogTitle className="text-white text-lg">
                   Share this Canvas
                 </DialogTitle>
                 <DialogDescription className="text-neutral-400">
@@ -76,7 +76,7 @@ function Navbar() {
                     }, 2000);
                   }}
                   disabled={isCopied}
-                  className="bg-[#FFA500] hover:bg-[#ffb733] text-white font-medium"
+                  className="bg-white hover:bg-[#ffb733] text-black font-medium"
                 >
                   {isCopied ? "Copied!" : "Copy"}
                 </Button>
